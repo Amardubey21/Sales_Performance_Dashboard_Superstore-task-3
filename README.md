@@ -1,2 +1,2 @@
-# Sales_Performance_Dashboard_Superstore-task-3
-Interactive Power BI Dashboard analyzing Sales, Profit, and Regional performance from Superstore dataset.
+# 📊 Sales Performance Dashboard (Superstore Data)
+Analyzing Sales, Profit, and Regional Performance using Power BI
